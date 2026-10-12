@@ -1,4 +1,3 @@
-# Getting Started
 Before even opening up your file explorer and creating a bunch of files, we need to know how PlayerSprites interprets things. There aren't a lot of concepts, and once you understand them, making a pack is pretty simple.
 
 # Important Concepts
