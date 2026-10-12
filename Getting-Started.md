@@ -25,12 +25,12 @@ These ARE **case sensitive**, so `cube` or `ufo` won't work.
 
 Every gamemode is independent. A pack can animate only the Cube and leave everything else vanilla, or do all eight. If a pack has no animations at all for the gamemode you're currently in, the mod just leaves your icons alone like it doesn't even exist.
 
-## Events
+### Events
 An **event** is something that happens in the game. `NormalJump`, `HardLanding`, `YellowOrb`, `PortalShip`, `DashStart`, etc. If you're familiar with the editor and have used the Event Trigger, you pretty much have access to all of those events in here, and the mod lets you attach an animation (and sound effects) to any of them! The full list is in [Available Events](https://eelslap.com/).
 
 On top of the game's events, PlayerSprites has a few of its own, we'll call them **Mod events**, which are all named `Mod:Thingy`. These are special events that aren't available in the game's event system, such as an event that runs on platformer idle, on death, or when nothing else is happening. These will be covered in [Mod Shortcuts & Special Events](https://eelslap.com/).
 
-## Animations
+### Animations
 In the pack's json, each animation is defined as an **event entry** inside a gamemode. Each entry says:
 
 - Which folder the images are in, and what they're called, following a pattern.
