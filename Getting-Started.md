@@ -121,7 +121,7 @@ If you want to keep working on your pack, just go back to its folder and mess ar
 That was easy, right?
 ~~ihopeso.~~
 
-## Where to go from here?
+# Where to go from here?
 Now that you've created a proper, working pack, it's time to start adding stuff to it! Check out these next pages for more info on how to **proceed** with your Sprite Pack!
 
 there's nothing yet.
