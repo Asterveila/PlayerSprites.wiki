@@ -101,6 +101,7 @@ The sequence also resets when the player respawns or restarts the level.
 - **Every game event** from the [Available Events](Available-Events) list.
 - **Shortcuts** like `Mod:AnyLanding` and `Mod:BoostOrbs` (see [Mod Shortcuts & Special Events](Mod-Shortcuts-and-Special-Events)).
 - **`Mod:Death`**, a special event that's *only* for sounds. It plays when the player dies, regardless of what kind of death animation (or none) the pack uses.
+- **`Mod:LevelComplete`**, plays when the player completes the level. This one works for both sounds and animations.
 `Mod:Update`, `Mod:Idle` and the other Mod events for animations can't trigger sounds, since they aren't actual one-time triggers that "happen".
  
 The **gamemode** that matters is the gamemode the player is in when the event happens. A sound under `Cube` plays for cube events only.
