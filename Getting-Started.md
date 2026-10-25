@@ -18,7 +18,7 @@ If you wanna check out the folder, you don't have to find it by yourself, though
 ### Gamemodes
 You play GD, so you already know what these are. A pack can define animations for any gamemode. The names the mod will look for are:
 
-`Cube`, `Ship`, `Ball`, `UFO`, `Wave`, `Robot`, `Spider`, `Swing`
+`Cube`, `Ship`, `Ball`, `UFO`, `Wave`, `Robot`, `Spider`, `Swing`, `Jetpack`
 
 These ARE **case sensitive**, so `cube` or `ufo` won't work.
 
@@ -56,6 +56,8 @@ Users can have as many packs installed as they like. Here's how the mod picks be
 
 - **For Sprites:** For each gamemode, the first enabled pack (in the order they show in the popup's list) that has animations for that gamemode and has that gamemode enabled is the one that gets used. So, one pack can edit the Cube, another the Ship, another the UFO, and so on.
 - **For SFX:** The first enabled pack with SFX on that has a sound for the event that just happened is the one that plays.
+
+Packs you **import** start **disabled**, and get placed at the **top** of the list, so they take priority over the ones you already had. Packs you register manually in `registry.json` are enabled by default and stay wherever you put them in the array.
 
 Users can turn things on/off per pack: the whole pack, Classic, Platformer, each gamemode, each individual animation, SFX as a whole, and each individual sound. Keep this in mind when naming your animations and sounds! since the names you pick show up in the user's menu.
 
