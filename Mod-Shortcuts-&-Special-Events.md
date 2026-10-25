@@ -60,6 +60,28 @@ The base animation for **Platformer** levels when the player is **standing still
 
 If you don't make one, nothing plays while standing. As soon as the player moves, `Mod:Update` takes over, and `Mod:Idle` comes back when they stop.
 
+### `Mod:LevelComplete`
+Plays when the player **completes the level**.
+
+- If your pack has it for the gamemode you finished the level in, your animation will play the moment the level complete effect happens. (When you hit the end wall/point, NOT when you start floating towards it)
+- Nothing else plays after it, so a non-looping animation just stays on its last frame. Give it a looping animation, or a `holdFor` of `-1`, if you want it to keep going.
+- If your pack **doesn't** have it, your sprite is hidden when the level is completed, so it doesn't stay frozen on screen and looking weird.
+- Like any other animation, it's listed in the mod's menu, so the user can turn it off.
+- It's also usable for **sounds**, so you can play something when you beat the level!
+
+```json
+"Cube": {
+	"Victory": {
+		"triggerOn": ["Mod:LevelComplete"],
+		"subfolder": "cube",
+		"spriteBaseName": "win_",
+		"frameCount": 6,
+		"frameTime": 0.08,
+		"loopAnim": false
+	}
+}
+```
+
 ### Death events
 The events the mod will look for when a player dies. 
 
@@ -108,6 +130,7 @@ This DOESN'T replace your vanilla death sound effect, instead, it plays on top o
 | --- | --- | --- | --- |
 | `Mod:Update` | Special | Sprites | Default animation (moving in Platformer, always in Classic). |
 | `Mod:Idle` | Special | Sprites | Default animation when standing still in Platformer. |
+| `Mod:LevelComplete` | Special | Sprites & sounds | Plays when the level is completed. |
 | `Mod:RetroDeath` | Special | Sprites | Death animation, the sprite drops off the screen. |
 | `Mod:StaticDeath` | Special | Sprites | Death animation, the sprite stays in place. |
 | `Mod:StaticDeathDisappear` | Special | Sprites | Death animation, the sprite fades away. |
@@ -116,4 +139,5 @@ This DOESN'T replace your vanilla death sound effect, instead, it plays on top o
 | `Mod:BoostOrbs` | Shortcut | Sprites & sounds | Yellow, pink, red and green orbs. |
 | `Mod:AnyFall` | Shortcut | Sprites & sounds | All `Fall*` events. |
 | `Mod:FallSpeeds` | Shortcut | Sprites & sounds | All `FallSpeed*` events. |
+
  
