@@ -53,6 +53,8 @@ Shortcuts:
 - `GravityDashOrb`
 - `SpiderOrb`
 - `TeleportOrb`
+- `DashStart`
+- `DashStop`
 
 Shortcut: `Mod:BoostOrbs` covers `YellowOrb`, `PinkOrb`, `RedOrb` and `GreenOrb`.
 
@@ -101,8 +103,6 @@ Shortcut: `Mod:BoostOrbs` covers `YellowOrb`, `PinkOrb`, `RedOrb` and `GreenOrb`
 - `SwingSwitch`
 - `WavePush`
 - `WaveRelease`
-- `DashStart`
-- `DashStop`
 
 ## Misc
 - `Checkpoint`
