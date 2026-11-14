@@ -45,9 +45,12 @@ You can mix a shortcut with an animation for one of the events it covers. **The 
 This also works with `cancelOn`: a shortcut in `cancelOn` cancels the animation when any of the events it covers happens.
 
 ## Special events
-These are only for animations, except for `Mod:Death`, which is only for sounds. Every one of them goes in `triggerOn` (or as the event ID, if you don't set `triggerOn`), like any other event.
+These are special events the mod defines for certain actions that the game's Event system doesn't cover. Every one of them goes in `triggerOn`(or as the event ID, if you don't set `triggerOn`)/`cancelOn` like any other event.
+Some of these are animations only, while some are SFX only.
 
 ### `Mod:Update`
+> Animations Only. (for now)
+
 The **default animation**. It plays whenever nothing else is playing, and comes back after any other animation ends. 90% of the time, this is gonna be your "running" animation in Cube, "flying" in Ship, etc etc.
  
 - In **Classic** levels, it's the "base", the one that plays while nothing else is going on, and the one you'll most likely see most of the time.
@@ -56,11 +59,15 @@ The **default animation**. It plays whenever nothing else is playing, and comes 
 - If a gamemode has no `Mod:Update`, there's no base animation, and in-between moments show the normal vanilla icon.
 
 ### `Mod:Idle`
+> Animations only.
+
 The base animation for **Platformer** levels when the player is **standing still** (not holding left or right). Only ever does something in Platformer, and is ignored in Classic.
 
 If you don't make one, nothing plays while standing. As soon as the player moves, `Mod:Update` takes over, and `Mod:Idle` comes back when they stop.
 
 ### `Mod:LevelComplete`
+> Animations & SFX.
+
 Plays when the player **completes the level**.
 
 - If your pack has it for the gamemode you finished the level in, your animation will play the moment the level complete effect happens. (When you hit the end wall/point, NOT when you start floating towards it)
@@ -82,7 +89,19 @@ Plays when the player **completes the level**.
 }
 ```
 
+### `Mod:HitGround`
+> Animations & SFX.
+
+Plays when the player **hits the ground** at all.
+This event essentially works as a more accurate alternative to the *Landing* events from the vanilla Events list.
+
+`Mod:HitGround` fires **anytime the player touches the ground**, regardless of the "landing strength".
+
+This fixes an issue when using any of the vanilla landing events or `Mod:AnyLanding` where a jump that directly aligned you with a platform (e.g. a 2 block tall jump) would skip any vanilla Landing events entirely, therefore, not triggering/cancelling animations and not playing SFX.
+
 ### Death events
+> Animations Only.
+
 The events the mod will look for when a player dies. 
 
 1. `Mod:RetroDeath`
@@ -109,7 +128,9 @@ Death animations always play, even if the animation that was playing is set to `
 }
 ```
 
-### `Mod:Death` (SFX only)
+### `Mod:Death`
+> SFX Only.
+
 Plays a **sound** when the player dies. It only works in `sounds.json`, since the three events above are the ones used for death animations. It plays regardless of what the pack does for the death sprite.
 
 ```json
@@ -131,6 +152,7 @@ This DOESN'T replace your vanilla death sound effect, instead, it plays on top o
 | `Mod:Update` | Special | Sprites | Default animation (moving in Platformer, always in Classic). |
 | `Mod:Idle` | Special | Sprites | Default animation when standing still in Platformer. |
 | `Mod:LevelComplete` | Special | Sprites & sounds | Plays when the level is completed. |
+| `Mod:HitGround` | Special | Sprites & Sounds | Plays when the player touches the ground, regardless of anything else. |
 | `Mod:RetroDeath` | Special | Sprites | Death animation, the sprite drops off the screen. |
 | `Mod:StaticDeath` | Special | Sprites | Death animation, the sprite stays in place. |
 | `Mod:StaticDeathDisappear` | Special | Sprites | Death animation, the sprite fades away. |
