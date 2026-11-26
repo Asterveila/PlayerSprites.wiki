@@ -31,7 +31,6 @@ Shortcuts:
 
 ## Jumping and inputs
 - `NormalJump`
-- `UFOJump`
 - `JumpPush`
 - `JumpRelease`
 - `LeftPush`
@@ -96,6 +95,7 @@ Shortcut: `Mod:BoostOrbs` covers `YellowOrb`, `PinkOrb`, `RedOrb` and `GreenOrb`
 ## Gamemode-specific
 - `RobotBoostStart`
 - `RobotBoostStop`
+- `UFOJump`
 - `ShipBoostStart`
 - `ShipBoostEnd`
 - `SpiderTeleport`
