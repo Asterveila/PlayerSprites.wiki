@@ -125,4 +125,9 @@ That was easy, right?
 # Where to go from here?
 Now that you've created a proper, working pack, it's time to start adding stuff to it! Check out these next pages for more info on how to **proceed** with your Sprite Pack!
 
-there's nothing yet.
+- [The Master JSON (SUPER important!!)](The-Master-JSON)
+- [Available Events](Available-Events)
+- [Mod Shortcuts and Special Events](Mod-Shortcuts-&-Special-Events)
+- [Mimic Entries](Mimics)
+- [SFX Packs](SFX-Packs)
+- [Taunts](Taunts)
